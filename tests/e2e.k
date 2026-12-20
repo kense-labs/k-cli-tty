@@ -14,5 +14,12 @@ fn main() {
     let e = cli_tty::detect_terminal(bad);
     assert(!e.ok && e.rc == 1);
     assert(cli_tty::tty_diagnostic(e.rc) == "invalid_terminal_dimensions");
+    assert(cli_tty::tty_diagnostic(99) == "unknown_error");
+    var p3 = cli_tty::TermProbe { is_tty: true, no_color: false, cols: 80, rows: 24, term: "xterm-256color", colorterm: "" };
+    assert(cli_tty::detect_terminal(p3).color_level == 2);
+    var p4 = cli_tty::TermProbe { is_tty: true, no_color: false, cols: 80, rows: 24, term: "xterm", colorterm: "" };
+    assert(cli_tty::detect_terminal(p4).color_level == 1);
+    var p5 = cli_tty::TermProbe { is_tty: true, no_color: false, cols: 80, rows: 24, term: "", colorterm: "" };
+    assert(cli_tty::detect_terminal(p5).color_level == 0);
     print("E2E OK");
 }
