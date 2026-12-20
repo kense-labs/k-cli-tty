@@ -1,4 +1,4 @@
-namespace core;
+namespace cli_tty_core;
 
 import std;
 

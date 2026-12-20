@@ -1,7 +1,7 @@
 namespace cli_tty;
 
 import std;
-import .internal.core;
+import .internal.cli_tty_core;
 
 struct TermProbe {
     is_tty:    bool     = true,
@@ -32,6 +32,6 @@ fn detect_terminal(probe: TermProbe&) -> TermCaps {
     if !probe.is_tty || probe.no_color || probe.term[..] == "dumb" {
         return TermCaps { ok: true, rc: 0, interactive: probe.is_tty && probe.term[..] != "dumb", color_level: 0 };
     }
-    let lvl = core::infer_color_level(probe.term[..], probe.colorterm[..]);
+    let lvl = cli_tty_core::infer_color_level(probe.term[..], probe.colorterm[..]);
     return TermCaps { ok: true, rc: 0, interactive: true, color_level: lvl };
 }
