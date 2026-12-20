@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `0c3b31fd04a6fd55377be83b5833bea2bfdb2982`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `f085659c2284333f68cc5b980551254d77c4984c`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为终端能力检测器，综合 is_tty、TERM、COLORTERM、NO_COLOR 与行列尺寸推导色彩等级（0/16/256/truecolor）与交互状态。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 12 个，为假的有 12 个。
 - 输入边界为覆盖 dumb/xterm-256color/truecolor、NO_COLOR、管道模式与非法尺寸共 48 组探测样本。

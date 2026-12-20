@@ -1,6 +1,6 @@
 # k-cli-tty
 
-K0816 · 终端能力检测 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0816 · 终端能力检测 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端能力检测器，综合 is_tty、TERM、COLORTERM、NO_COLOR 与行列尺寸推导色彩等级（0/16/256/truecolor）与交互状态。
 
@@ -11,7 +11,7 @@ K0816 · 终端能力检测 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import cli_tty;`：
 
 ```sh
-k add kense-labs/k-cli-tty --version "^0.1.0"
+k add kense-labs/k-cli-tty --version "^0.1.1"
 k lock
 k audit
 ```
