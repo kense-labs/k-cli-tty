@@ -1,0 +1,8 @@
+{
+  "scope": "终端能力检测器，综合 is_tty、TERM、COLORTERM、NO_COLOR 与行列尺寸推导色彩等级（0/16/256/truecolor）与交互状态。",
+  "domain": "覆盖 dumb/xterm-256color/truecolor、NO_COLOR、管道模式与非法尺寸共 48 组探测样本。",
+  "mutant": [
+    "    if !probe.is_tty || probe.no_color || probe.term[..] == \"dumb\" {",
+    "    if !probe.is_tty || probe.no_color {"
+  ]
+}
