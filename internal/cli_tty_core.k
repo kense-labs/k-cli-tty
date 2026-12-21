@@ -2,7 +2,7 @@ namespace cli_tty_core;
 
 import std;
 
-fn infer_color_level(term: const u8[:], colorterm: const u8[:]) -> i64 {
+inline fn infer_color_level(term: const u8[:], colorterm: const u8[:]) -> i64 {
     if colorterm == "truecolor" || colorterm == "24bit" {
         return 3;
     }
